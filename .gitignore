@@ -1,0 +1,12 @@
+# Dépendances Node.js
+node_modules/
+
+# Fichiers macOS
+.DS_Store
+
+# Variables d'environnement
+.env
+.env.*
+
+# Logs
+npm-debug.log*
